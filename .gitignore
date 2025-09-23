@@ -1,0 +1,34 @@
+# Virtual environment
+venv/
+env/
+.vnv/
+.vnv*/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+
+# Logs and artifacts
+logs/
+*.log
+
+
+.env
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# Build / Packaging
+build/
+dist/
+*.egg-info/
+
+# data files
+historical_data/
